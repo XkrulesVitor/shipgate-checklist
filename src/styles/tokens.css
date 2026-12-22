@@ -1,0 +1,131 @@
+/*
+ * Tokens de Design — ShipGate (Editorial Claro / Studio Técnico + Modo Escuro)
+ * Paleta inspirada em caderno técnico de engenharia: papel marfim quente,
+ * superfícies brancas nítidas, carvão profundo e acento Azul Cobalto.
+ */
+
+:root {
+  color-scheme: light;
+  /* === Superfícies (Modo Claro — Padrão) === */
+  --bg-canvas: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3efe8;
+  --bg-hover: #ece7dd;
+  --bg-input: #ffffff;
+  --bg-code: #f5f2ec;
+
+  /* === Bordas === */
+  --border-soft: #e4e0d8;
+  --border-strong: #ccc5b8;
+
+  /* === Tipografia (WCAG AA+ >= 4.5:1) === */
+  --ink-primary: #18181b;
+  --ink-secondary: #4a4a54;
+  --ink-muted: #666672;
+
+  /* === Acento Principal (Azul Cobalto) === */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-ink: #ffffff;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --accent-text: #1d4ed8;
+
+  /* === Semáforo do Ship Gate === */
+  --ready-ink: #166534;
+  --ready-bg: #dcfce7;
+  --ready-border: #86efac;
+  --ready-bar: #16a34a;
+
+  --progress-ink: #92400e;
+  --progress-bg: #fef3c7;
+  --progress-border: #fcd34d;
+  --progress-bar: #2563eb;
+
+  --blocked-ink: #991b1b;
+  --blocked-bg: #fee2e2;
+  --blocked-border: #fca5a5;
+  --blocked-bar: #dc2626;
+
+  --neutral-ink: #475569;
+  --neutral-bg: #f1f5f9;
+  --neutral-border: #cbd5e1;
+
+  /* === Fontes === */
+  --font-display: 'Instrument Sans', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* === Raios e Sombras === */
+  --radius-xs: 6px;
+  --radius-sm: 9px;
+  --radius-md: 13px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(24, 24, 27, 0.05);
+  --shadow-sm: 0 2px 8px rgba(24, 24, 27, 0.06);
+  --shadow-md: 0 10px 30px rgba(24, 24, 27, 0.09);
+  --shadow-modal: 0 24px 64px rgba(15, 23, 42, 0.24);
+
+  --focus-ring: 0 0 0 2px var(--bg-surface), 0 0 0 4px var(--accent);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+}
+
+/* === Modo Escuro (Opcional via Toggle) === */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-canvas: #0e1015;
+  --bg-surface: #151821;
+  --bg-subtle: #1c202c;
+  --bg-hover: #242938;
+  --bg-input: #10131b;
+  --bg-code: #0c0e14;
+
+  --border-soft: #262c3d;
+  --border-strong: #39425a;
+
+  --ink-primary: #f4f4f6;
+  --ink-secondary: #b1b7c9;
+  --ink-muted: #8b93a8;
+
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --accent-border: rgba(96, 165, 250, 0.36);
+  --accent-text: #93c5fd;
+
+  --ready-ink: #86efac;
+  --ready-bg: rgba(22, 163, 74, 0.16);
+  --ready-border: rgba(74, 222, 128, 0.35);
+  --ready-bar: #22c55e;
+
+  --progress-ink: #fde68a;
+  --progress-bg: rgba(217, 119, 6, 0.18);
+  --progress-border: rgba(251, 191, 36, 0.35);
+  --progress-bar: #3b82f6;
+
+  --blocked-ink: #fca5a5;
+  --blocked-bg: rgba(220, 38, 38, 0.18);
+  --blocked-border: rgba(248, 113, 113, 0.36);
+  --blocked-bar: #ef4444;
+
+  --neutral-ink: #cbd5e1;
+  --neutral-bg: rgba(148, 163, 184, 0.14);
+  --neutral-border: rgba(148, 163, 184, 0.3);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+  }
+}
